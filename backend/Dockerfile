@@ -1,4 +1,4 @@
-FROM golang:1.25.1-alpine AS build
+FROM golang:1.27.5-alpine AS build
 
 RUN apk update && apk add --no-cache git ca-certificates tzdata && update-ca-certificates
 
